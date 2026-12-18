@@ -1,0 +1,7 @@
+streamlit>=1.36
+openai>=1.40
+pandas>=2.0
+numpy
+scipy
+openpyxl
+plotly>=5.20
